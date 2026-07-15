@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Butterfly Kisses Events — Event Planning & Decor in North Jersey</title>
+<meta name="description" content="Butterfly Kisses Events — event planner & decorator in North Jersey. Centerpieces, balloons, backdrops, and rentals for birthdays, baby showers, weddings & more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blush:#FBF6F3;
+  --petal:#F2D9E0;
+  --lilac:#DCCBEA;
+  --plum:#4E3352;
+  --plum-soft:#7A5E7E;
+  --gold:#B98A4E;
+  --white:#FFFFFF;
+  --shadow:0 10px 30px rgba(78,51,82,.10);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:var(--blush);color:var(--plum);line-height:1.6;font-weight:400}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.15}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:14px}
+
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:50;background:rgba(251,246,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(78,51,82,.08)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Cormorant Garamond',serif;font-size:1.25rem;letter-spacing:.04em}
+.brand svg{width:30px;height:30px}
+.nav-links{display:flex;align-items:center;gap:28px;font-size:.92rem;font-weight:500}
+.nav-links a:not(.btn){opacity:.85;transition:opacity .2s}
+.nav-links a:not(.btn):hover{opacity:1}
+.btn{display:inline-block;background:var(--plum);color:#fff;padding:12px 26px;border-radius:999px;font-weight:500;font-size:.92rem;letter-spacing:.03em;border:none;cursor:pointer;transition:transform .2s, background .2s}
+.btn:hover{background:#3c2740;transform:translateY(-1px)}
+.btn.gold{background:var(--gold)}
+.btn.gold:hover{background:#a3763c}
+.btn.ghost{background:transparent;color:var(--plum);border:1.5px solid var(--plum)}
+.btn.ghost:hover{background:var(--plum);color:#fff}
+
+/* ---------- hero ---------- */
+header{position:relative;overflow:hidden;padding:96px 0 110px;background:
+  radial-gradient(600px 400px at 85% 15%, rgba(220,203,234,.55), transparent 70%),
+  radial-gradient(500px 380px at 8% 80%, rgba(242,217,224,.7), transparent 70%),
+  var(--blush)}
+.hero-inner{max-width:1120px;margin:0 auto;padding:0 24px;text-align:center;position:relative;z-index:2}
+.hero-inner h1{font-size:clamp(2.6rem,6vw,4.4rem);margin-bottom:8px}
+.hero-inner h1 em{font-style:italic;color:var(--plum-soft)}
+.hero-sub{font-size:1.08rem;color:var(--plum-soft);max-width:560px;margin:18px auto 34px}
+.hero-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.fly{position:absolute;z-index:1;opacity:.5;animation:float 7s ease-in-out infinite}
+.fly svg{width:100%;height:100%}
+.fly.f1{width:56px;top:16%;left:9%}
+.fly.f2{width:38px;top:60%;right:12%;animation-delay:2.2s;animation-duration:9s}
+.fly.f3{width:28px;top:26%;right:26%;animation-delay:1s;opacity:.35}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-18px) rotate(5deg)}}
+@media (prefers-reduced-motion: reduce){.fly{animation:none}}
+
+/* ---------- services strip ---------- */
+.services{background:var(--white);border-top:1px solid rgba(78,51,82,.06);border-bottom:1px solid rgba(78,51,82,.06)}
+.services .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:26px 24px;text-align:center}
+.services span{font-size:.92rem;letter-spacing:.14em;text-transform:uppercase;color:var(--plum-soft);font-weight:500}
+
+/* ---------- gallery ---------- */
+section{padding:84px 0}
+.sec-head{text-align:center;max-width:620px;margin:0 auto 44px}
+.sec-head h2{font-size:clamp(2rem,4vw,2.9rem)}
+.sec-head p{color:var(--plum-soft);margin-top:10px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:38px}
+.chip{padding:10px 22px;border-radius:999px;border:1.5px solid rgba(78,51,82,.25);background:transparent;color:var(--plum);font-family:'Jost',sans-serif;font-size:.9rem;font-weight:500;cursor:pointer;transition:all .2s}
+.chip:hover{border-color:var(--plum)}
+.chip.active{background:var(--plum);color:#fff;border-color:var(--plum)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{border-radius:18px;overflow:hidden;background:var(--white);box-shadow:var(--shadow);cursor:pointer;transition:transform .25s;border:none;text-align:left;padding:0;font-family:inherit;color:inherit}
+.card:hover{transform:translateY(-5px)}
+.card:focus-visible,.chip:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ph{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;position:relative}
+.ph small{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(78,51,82,.55)}
+.ph .mark{width:64px;height:64px;opacity:.5}
+.g-pink{background:linear-gradient(150deg,#F7DFE6,#EFC6D3)}
+.g-lilac{background:linear-gradient(150deg,#E6D9F2,#CBB3E0)}
+.g-blue{background:linear-gradient(150deg,#DCE9F5,#BBD3E9)}
+.g-gold{background:linear-gradient(150deg,#F5E9D4,#E4CB9D)}
+.g-mint{background:linear-gradient(150deg,#DDEFE4,#BBDCC8)}
+.g-ivory{background:linear-gradient(150deg,#F6EFE7,#E8D9CC)}
+.card-body{padding:18px 20px 20px}
+.card-body h3{font-size:1.3rem}
+.card-tag{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.card-body p{font-size:.9rem;color:var(--plum-soft);margin-top:6px}
+
+/* ---------- about ---------- */
+.about{background:var(--white)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about-photo{aspect-ratio:4/5;border-radius:18px;display:flex;align-items:center;justify-content:center;position:relative;background:linear-gradient(160deg,#EFD7DF,#D9C4E6)}
+.about h2{font-size:clamp(2rem,4vw,2.7rem);margin-bottom:16px}
+.about p{color:var(--plum-soft);margin-bottom:14px}
+.ig-link{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--plum);border-bottom:2px solid var(--gold);padding-bottom:2px;margin-top:8px}
+
+/* ---------- contact ---------- */
+.contact{background:
+  radial-gradient(500px 340px at 90% 10%, rgba(220,203,234,.5), transparent 70%),
+  var(--blush)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
+.contact-info h2{font-size:clamp(2rem,4vw,2.7rem);margin-bottom:14px}
+.contact-info p{color:var(--plum-soft);margin-bottom:18px}
+form{background:var(--white);border-radius:18px;padding:32px;box-shadow:var(--shadow);display:grid;gap:16px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--plum-soft);display:block;margin-bottom:6px}
+input,select,textarea{width:100%;padding:13px 14px;border:1.5px solid rgba(78,51,82,.18);border-radius:10px;font-family:'Jost',sans-serif;font-size:.95rem;color:var(--plum);background:#FDFBFA}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}
+textarea{resize:vertical;min-height:110px}
+.form-note{font-size:.8rem;color:var(--plum-soft);text-align:center}
+
+/* ---------- modal ---------- */
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(60,39,64,.5);backdrop-filter:blur(4px)}
+.modal.open{display:flex}
+.modal-box{background:var(--white);border-radius:18px;max-width:440px;width:100%;padding:36px;text-align:center;position:relative}
+.modal-box h3{font-size:1.7rem;margin:10px 0 6px}
+.modal-box p{color:var(--plum-soft);font-size:.95rem;margin-bottom:22px}
+.modal-close{position:absolute;top:12px;right:16px;background:none;border:none;font-size:1.5rem;color:var(--plum-soft);cursor:pointer}
+
+/* ---------- footer ---------- */
+footer{background:var(--plum);color:#EFE4F0;padding:44px 0;text-align:center}
+footer .brand{justify-content:center;color:#fff;margin-bottom:10px}
+footer p{font-size:.85rem;opacity:.75}
+
+@media (max-width:860px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .about .wrap,.contact-grid{grid-template-columns:1fr}
+  .services .wrap{grid-template-columns:repeat(2,1fr)}
+  .nav-links a:not(.btn){display:none}
+}
+@media (max-width:520px){
+  .grid{grid-template-columns:1fr}
+  .f-row{grid-template-columns:1fr}
+  header{padding:70px 0 80px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <g id="butterfly">
+      <path d="M50 52 C30 20, 4 22, 8 44 C11 60, 34 62, 48 55 Z" fill="currentColor" opacity=".85"/>
+      <path d="M54 52 C74 20, 100 22, 96 44 C93 60, 70 62, 56 55 Z" fill="currentColor" opacity=".85"/>
+      <path d="M50 56 C36 70, 20 88, 30 92 C40 95, 50 74, 51 62 Z" fill="currentColor" opacity=".6"/>
+      <path d="M54 56 C68 70, 84 88, 74 92 C64 95, 54 74, 53 62 Z" fill="currentColor" opacity=".6"/>
+      <ellipse cx="52" cy="58" rx="3" ry="12" fill="currentColor"/>
+    </g>
+  </defs>
+</svg>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#top" class="brand" style="color:var(--plum)">
+      <svg viewBox="0 0 104 104" style="color:var(--gold)"><use href="#butterfly"/></svg>
+      Butterfly Kisses Events
+    </a>
+    <div class="nav-links">
+      <a href="#gallery">Our Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn gold">Book an Event</a>
+    </div>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="fly f1" style="color:var(--gold)"><svg viewBox="0 0 104 104"><use href="#butterfly"/></svg></div>
+  <div class="fly f2" style="color:var(--plum-soft)"><svg viewBox="0 0 104 104"><use href="#butterfly"/></svg></div>
+  <div class="fly f3" style="color:var(--gold)"><svg viewBox="0 0 104 104"><use href="#butterfly"/></svg></div>
+  <div class="hero-inner">
+    <div class="eyebrow">Event Planning &amp; Decor · North Jersey</div>
+    <h1>Creating <em>lifelong memories</em>,<br>one celebration at a time</h1>
+    <p class="hero-sub">Custom centerpieces, balloon installations, backdrops, and party rentals — designed around your moment, styled down to the last detail.</p>
+    <div class="hero-ctas">
+      <a href="#gallery" class="btn">See Our Work</a>
+      <a href="#contact" class="btn ghost">Book an Event</a>
+    </div>
+  </div>
+</header>
+
+<div class="services">
+  <div class="wrap">
+    <span>Centerpieces</span>
+    <span>Balloon Installations</span>
+    <span>Backdrops</span>
+    <span>Party Rentals</span>
+  </div>
+</div>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">The Gallery</div>
+      <h2>Browse by party type</h2>
+      <p>Every event tells a story. Tap a celebration to see more and inquire about a similar look for your own event.</p>
+    </div>
+
+    <div class="filters" role="tablist" aria-label="Filter gallery by party type">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="birthday">Birthdays</button>
+      <button class="chip" data-filter="kids">Kids' Parties</button>
+      <button class="chip" data-filter="bridal">Bridal &amp; Weddings</button>
+      <button class="chip" data-filter="balloon">Balloons &amp; Backdrops</button>
+      <button class="chip" data-filter="center">Centerpieces &amp; Tablescapes</button>
+    </div>
+
+    <div class="grid" id="grid">
+      <button class="card" data-cat="birthday" data-name="Winter Wonderland Birthday">
+        <img src="images/img1.jpg" alt="Winter Wonderland Birthday — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Birthday</span><h3>Winter Wonderland Birthday</h3><p>Evergreen &amp; navy balloon garland with custom name backdrop and snowy pines.</p></div>
+      </button>
+      <button class="card" data-cat="birthday" data-name="Après-Ski Celebration">
+        <img src="images/img2.jpg" alt="Après-Ski Celebration — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Birthday</span><h3>Après-Ski Celebration</h3><p>Emerald balloon centerpieces with mini-ski accents across the whole venue.</p></div>
+      </button>
+      <button class="card" data-cat="kids" data-name="&quot;TWO Fast&quot; Race Day">
+        <img src="images/n3.jpg" alt="&quot;TWO Fast&quot; Race Day — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Kids</span><h3>"TWO Fast" Race Day</h3><p>Checkered-flag backdrop with a red, black &amp; cream racing garland.</p></div>
+      </button>
+      <button class="card" data-cat="kids" data-name="Daisy First Birthday">
+        <img src="images/img3.jpg" alt="Daisy First Birthday — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Kids</span><h3>Daisy First Birthday</h3><p>Blush &amp; mauve daisy garland wrapping a custom milestone backdrop.</p></div>
+      </button>
+      <button class="card" data-cat="bridal" data-name="&quot;Til Death&quot; Wedding Arch">
+        <img src="images/img4.jpg" alt="&quot;Til Death&quot; Wedding Arch — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Bridal &amp; Weddings</span><h3>"Til Death" Wedding Arch</h3><p>Dramatic floral columns in ivory, blush &amp; terracotta framing a custom sign.</p></div>
+      </button>
+      <button class="card" data-cat="kids" data-name="Under-the-Sea First Birthday">
+        <img src="images/n1.jpg" alt="Under-the-Sea First Birthday — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Kids</span><h3>Under-the-Sea First Birthday</h3><p>Balloon octopus, marquee number &amp; pastel garlands across the whole backyard.</p></div>
+      </button>
+      <button class="card" data-cat="balloon" data-name="Mermaid Staircase Install">
+        <img src="images/n5.jpg" alt="Mermaid Staircase Install — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Balloons &amp; Backdrops</span><h3>Mermaid Staircase Install</h3><p>Pastel pink, lilac &amp; seafoam garland flowing down the staircase with seashell props.</p></div>
+      </button>
+      <button class="card" data-cat="bridal" data-name="Blush & Lavender Flower Wall">
+        <img src="images/img8.jpg" alt="Blush & Lavender Flower Wall — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Bridal &amp; Weddings</span><h3>Blush &amp; Lavender Flower Wall</h3><p>Monogram arch flanked by rose columns with a full flower cart display.</p></div>
+      </button>
+      <button class="card" data-cat="kids" data-name="Little Ladybug Turns One">
+        <img src="images/img7.jpg" alt="Little Ladybug Turns One — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Kids</span><h3>Little Ladybug Turns One</h3><p>Red &amp; pink daisy garland with marquee number for a first birthday.</p></div>
+      </button>
+      <button class="card" data-cat="bridal" data-name="Future Mr & Mrs — All White">
+        <img src="images/n2.jpg" alt="Future Mr & Mrs — All White — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Bridal &amp; Weddings</span><h3>Future Mr &amp; Mrs — All White</h3><p>Cloud-white garland on a custom calligraphy engagement backdrop.</p></div>
+      </button>
+      <button class="card" data-cat="kids" data-name="Barnyard Bash">
+        <img src="images/img9.jpg" alt="Barnyard Bash — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Kids</span><h3>Barnyard Bash</h3><p>Custom red barn backdrop with cow-print balloon columns, styled outdoors.</p></div>
+      </button>
+      <button class="card" data-cat="balloon" data-name="White & Gold Statement Garland">
+        <img src="images/n7.jpg" alt="White & Gold Statement Garland — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Balloons &amp; Backdrops</span><h3>White &amp; Gold Statement Garland</h3><p>Chrome gold &amp; white install on a custom arch — engagement party glam.</p></div>
+      </button>
+      <button class="card" data-cat="bridal" data-name="Rehearsal Dinner Welcome">
+        <img src="images/img6.jpg" alt="Rehearsal Dinner Welcome — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Bridal &amp; Weddings</span><h3>Rehearsal Dinner Welcome</h3><p>Custom welcome sign, candlelit tablescape &amp; fresh florals for the night before.</p></div>
+      </button>
+      <button class="card" data-cat="center" data-name="Candlelit Celebration Dinner">
+        <img src="images/img5.jpg" alt="Candlelit Celebration Dinner — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Centerpieces</span><h3>Candlelit Celebration Dinner</h3><p>Full venue tablescape: candles, florals &amp; gold accents for an intimate dinner.</p></div>
+      </button>
+      <button class="card" data-cat="center" data-name="Rose & Carnation Centerpiece">
+        <img src="images/n4.jpg" alt="Rose & Carnation Centerpiece — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Centerpieces</span><h3>Rose &amp; Carnation Centerpiece</h3><p>Fresh pink roses and carnations styled on silk runners with fruit accents.</p></div>
+      </button>
+      <button class="card" data-cat="center" data-name="Pastel Party Tablescape">
+        <img src="images/n6.jpg" alt="Pastel Party Tablescape — event decor by Butterfly Kisses Events" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%;display:block">
+        <div class="card-body"><span class="card-tag">Centerpieces</span><h3>Pastel Party Tablescape</h3><p>Jumbo balloon-and-tassel centerpieces on pink tables for an outdoor party.</p></div>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-photo" style="background:none"><img src="images/img4.jpg" alt="Floral wedding arch by Butterfly Kisses Events" style="width:100%;height:100%;object-fit:cover;border-radius:18px"></div>
+    <div>
+      <div class="eyebrow">About Us</div>
+      <h2>A decade of unforgettable celebrations</h2>
+      <p>For over 10 years, Butterfly Kisses Events has been designing and decorating celebrations across North Jersey — from intimate first birthdays to weddings, engagements, and everything in between.</p>
+      <p>We handle the full look of your event — custom centerpieces, balloon installations, backdrops, and party rentals — designed around your theme and delivered down to the last detail, so you can be a guest at your own party.</p>
+      <a class="ig-link" href="https://www.instagram.com/butterflykissesevents" target="_blank" rel="noopener">Follow along on Instagram 🦋</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <div class="eyebrow">Let's Plan Together</div>
+      <h2>Book your event</h2>
+      <p>Tell us a little about your celebration and we'll get back to you with ideas, availability, and a quote. Serving North Jersey and surrounding areas.</p>
+      <p><strong>Instagram:</strong> <a href="https://www.instagram.com/butterflykissesevents" target="_blank" rel="noopener" style="border-bottom:1.5px solid var(--gold)">@butterflykissesevents</a></p>
+    </div>
+    <form id="inquiryForm">
+      <div class="f-row">
+        <div><label for="name">Your name</label><input id="name" name="name" required placeholder="Jane Smith"></div>
+        <div><label for="phone">Phone or email</label><input id="phone" name="phone" required placeholder="(201) 555-0100"></div>
+      </div>
+      <div class="f-row">
+        <div>
+          <label for="etype">Event type</label>
+          <select id="etype" name="etype">
+            <option>Birthday Party</option>
+            <option>Baby Shower</option>
+            <option>Bridal Shower / Wedding</option>
+            <option>Kids' Party</option>
+            <option>Balloons / Backdrop Only</option>
+            <option>Centerpieces / Tablescapes</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div><label for="edate">Event date</label><input id="edate" name="edate" type="date"></div>
+      </div>
+      <div><label for="msg">Tell us about your event</label><textarea id="msg" name="msg" placeholder="Guest count, venue, theme ideas, colors..."></textarea></div>
+      <button type="submit" class="btn gold" style="width:100%">Send Inquiry</button>
+      <div class="form-note" id="formNote">We usually reply within 24 hours 🦋</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="brand"><svg viewBox="0 0 104 104" style="width:26px;color:var(--gold)"><use href="#butterfly"/></svg> Butterfly Kisses Events</div>
+  <p>Event Planner &amp; Decorator · North Jersey · © 2026 Butterfly Kisses Events</p>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <svg viewBox="0 0 104 104" style="width:52px;margin:0 auto;color:var(--gold)"><use href="#butterfly"/></svg>
+    <h3 id="modalTitle">Event Name</h3>
+    <p>Love this look? Tell us about your event and we'll design something just as special for you.</p>
+    <button class="btn gold" id="modalInquire" style="width:100%">Inquire about this event</button>
+  </div>
+</div>
+
+<script>
+// ----- gallery filters -----
+const chips = document.querySelectorAll('.chip');
+const cards = document.querySelectorAll('.card');
+chips.forEach(chip => chip.addEventListener('click', () => {
+  chips.forEach(c => c.classList.remove('active'));
+  chip.classList.add('active');
+  const f = chip.dataset.filter;
+  cards.forEach(card => {
+    card.style.display = (f === 'all' || card.dataset.cat === f) ? '' : 'none';
+  });
+}));
+
+// ----- card -> modal -> prefill contact -----
+const modal = document.getElementById('modal');
+const modalTitle = document.getElementById('modalTitle');
+let currentCat = null;
+const catToOption = {birthday:'Birthday Party', bridal:'Bridal Shower / Wedding', kids:"Kids' Party", balloon:'Balloons / Backdrop Only', center:'Centerpieces / Tablescapes'};
+
+cards.forEach(card => card.addEventListener('click', () => {
+  modalTitle.textContent = card.dataset.name;
+  currentCat = card.dataset.cat;
+  modal.classList.add('open');
+}));
+document.getElementById('modalClose').addEventListener('click', () => modal.classList.remove('open'));
+modal.addEventListener('click', e => { if (e.target === modal) modal.classList.remove('open'); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') modal.classList.remove('open'); });
+
+document.getElementById('modalInquire').addEventListener('click', () => {
+  modal.classList.remove('open');
+  const sel = document.getElementById('etype');
+  if (currentCat && catToOption[currentCat]) sel.value = catToOption[currentCat];
+  const msg = document.getElementById('msg');
+  msg.value = 'Hi! I saw "' + modalTitle.textContent + '" in your gallery and would love something similar. ';
+  document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+  setTimeout(() => document.getElementById('name').focus(), 600);
+});
+
+// ----- form (placeholder: opens email draft — swap for Formspree/EmailJS before launch) -----
+const BUSINESS_EMAIL = 'hello@butterflykissesevents.com'; // <-- replace with her real email
+document.getElementById('inquiryForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const g = id => document.getElementById(id).value;
+  const body = encodeURIComponent(
+    'Name: ' + g('name') + '\nContact: ' + g('phone') + '\nEvent type: ' + g('etype') +
+    '\nEvent date: ' + g('edate') + '\n\n' + g('msg'));
+  window.location.href = 'mailto:' + BUSINESS_EMAIL + '?subject=' +
+    encodeURIComponent('Event Inquiry — ' + g('etype')) + '&body=' + body;
+  document.getElementById('formNote').textContent = 'Opening your email app to send the inquiry...';
+});
+</script>
+</body>
+</html>
